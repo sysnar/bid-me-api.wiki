@@ -107,3 +107,55 @@
   "data": ""
 }
 ```
+
+*** 
+
+## 회원탈퇴
+파라미터로 전달하는 사용자 ID와 일치하는 회원계정을 삭제합니다.
+
+### End-Point
+`DELETE /user`
+
+### Request Header
+| Header   |  Description | Requirement  |
+|-------------|:-------------:|:-------------:|
+| Authorization       |  사용자 인증 수단, 액세스 토큰 값 <br> Authorization: Bearer {ACCESS_TOKEN}        |Required |
+
+
+### Request Form Data
+| Parameter   |      Type      |  Description | Requirement  |
+|-------------|:--------------:|:-------------:|:-------------:|
+| id     |    string    |   조회하려는 사용자 ID, uuid로 고정        |Required|
+
+
+### Example Request
+```
+{
+  "id": "{USER_ID}",
+}
+```
+
+### Response Form Data
+| Parameter   |      Type      |  Description |
+|-------------|:--------------:|:-------------:|
+| statusCode |  string  | 회원정보 삭제처리 결과코드        |
+| message  |    string    |   회원정보 삭제결과 메세지        |
+| data   | string  |            |
+
+### Example Response
+성공시 - `HTTP/1.1 200 OK` 
+```
+{
+  "statusCode": "OK",
+  "message": "회원정보 삭제에 성공하였습니다.",
+  "data": ""
+}
+```
+실패시 - `500 Error`
+```
+{
+  "statusCode": "SERVER_ERROR",
+  "message": "회원정보 삭제에 실패하였습니다.",
+  "data": ""
+}
+```
