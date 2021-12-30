@@ -30,7 +30,7 @@
 | data   | string  |    생성되는 계정의 비밀번호        |
 
 ### Example Response
-성공시 - `200 OK` 
+성공시 - `HTTP/1.1 200 OK` 
 ```
 {
   "statusCode": "OK",
@@ -76,7 +76,7 @@
 | data   | string  |    생성되는 계정의 비밀번호        |
 
 ### Example Response
-성공시 - `200 OK` 
+성공시 - `HTTP/1.1 200 OK` 
 ```
 {
   "statusCode": "OK",
@@ -136,7 +136,7 @@
 | data   | string  |    생성되는 계정의 비밀번호        |
 
 ### Example Response
-성공시 - `200 OK` 
+성공시 - `HTTP/1.1 200 OK` 
 ```
 {
   "statusCode": "OK",
