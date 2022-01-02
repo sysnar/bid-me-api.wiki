@@ -25,9 +25,9 @@
 ### Response Form Data
 | Parameter   |      Type      |  Description |
 |-------------|:--------------:|:-------------:|
-| statusCode |  string  | 생성되는 계정의 사용자 ID        |
-| message  |    string    |   생성되는 계정의 이메일 - 해당 주소로 인증메일 발송        |
-| data   | string  |    생성되는 계정의 비밀번호        |
+| statusCode |  string  | 요청처리 결과코드        |
+| message  |    string    |   요청처리 결과 메세지        |
+| data   | string  |    요청처리 여부 결과값        |
 
 ### Example Response
 성공시 - `HTTP/1.1 200 OK` 
@@ -71,9 +71,9 @@
 ### Response Form Data
 | Parameter   |      Type      |  Description |
 |-------------|:--------------:|:-------------:|
-| statusCode |  string  | 생성되는 계정의 사용자 ID        |
-| message  |    string    |   생성되는 계정의 이메일 - 해당 주소로 인증메일 발송        |
-| data   | string  |    생성되는 계정의 비밀번호        |
+| statusCode |  string  | 요청처리 결과코드        |
+| message  |    string    |   요청처리 결과 메세지        |
+| data   | string  |    로그인 성공시 인증토큰 발급        |
 
 ### Example Response
 성공시 - `HTTP/1.1 200 OK` 
